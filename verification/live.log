@@ -1,0 +1,20 @@
+cycle epoch 1 loss 12.045589447021484
+decoder epoch 1 loss 474.17431640625
+head buffer 2048 descriptors
+head epoch 1 loss 1.0
+initialized 3 {'head': 1.0, 'cycle': (12.045589447021484, 0.7006083726882935), 'decoder': 474.17431640625}
+cycle epoch 1 loss 8.80479621887207
+decoder epoch 1 loss 467.80328369140625
+head buffer 2048 descriptors
+head epoch 1 loss 1.0
+cycle epoch 1 loss 8.051532745361328
+decoder epoch 1 loss 478.98052978515625
+head buffer 2048 descriptors
+head epoch 1 loss 1.0
+live skipped 33
+cycle epoch 1 loss 8.07969856262207
+decoder epoch 1 loss 458.6240539550781
+head buffer 2048 descriptors
+head epoch 1 loss 1.0
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()

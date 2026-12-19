@@ -1,0 +1,87 @@
+Writing validation logs to scratch/validation.RJjbjZ
+test_absolute_pnp (test_core.GeometryTests) ... ok
+test_grid (test_core.GeometryTests) ... ok
+test_invalid_map (test_core.GeometryTests) ... ok
+test_mask (test_core.GeometryTests) ... ok
+test_proj (test_core.GeometryTests) ... ok
+test_robust_endpoints (test_core.GeometryTests) ... ok
+test_route (test_core.GeometryTests) ... ok
+test_warp (test_core.GeometryTests) ... ok
+test_archived_decoder (test_core.ProtocolTests) ... ok
+test_confidence (test_core.ProtocolTests) ... ok
+test_cosine (test_core.ProtocolTests) ... ok
+test_latest (test_core.ProtocolTests) ... ok
+test_metrics_and_gaps (test_core.ProtocolTests) ... ok
+test_timed_ingestion (test_core.ProtocolTests) ... live skipped 1
+ok
+test_unlabeled_stream (test_core.ProtocolTests) ... ok
+test_window (test_core.ProtocolTests) ... ok
+test_bad_cache_no_mutation (test_defaults.DefaultTests) ... Texture slots 8, source augmentations 7
+Texture slots 8, source augmentations 7
+ok
+test_explicit_settings (test_defaults.DefaultTests) ... ok
+test_filtered_generation (test_defaults.DefaultTests) ... Texture slots 8, source augmentations 2
+ok
+test_legacy_slots (test_defaults.DefaultTests) ... Texture slots 8, source augmentations 0
+ok
+test_strict_policy (test_defaults.DefaultTests) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.942s
+
+OK
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+descriptor shape torch.Size([4, 256]) max diff 0.0 min cosine 1.0
+Texture slots 32, source augmentations 0
+offline 1 33.73359298706055
+first step encoder delta 0.00010001659393310547
+Texture slots 32, source augmentations 0
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+PASS offline gradients and resume
+retrieval torch.Size([4, 256])
+cycle epoch 1 loss 12.045583724975586
+decoder epoch 1 loss 474.17425537109375
+head buffer 2048 descriptors
+head epoch 1 loss 1.0
+init 3 {'head': 1.0, 'cycle': (12.045583724975586, 0.7006098031997681), 'decoder': 474.17425537109375}
+candidates [3, 1, 2, 0]
+cycle epoch 1 loss 8.054131507873535
+decoder epoch 1 loss 467.0359191894531
+head buffer 2048 descriptors
+head epoch 1 loss 1.0
+background 3 6 [2, 3] {'head': 1.0, 'cycle': (8.054131507873535, 0.3728184103965759), 'decoder': 467.0359191894531}
+cycle epoch 1 loss 8.344566345214844
+decoder epoch 1 loss 478.70050048828125
+head buffer 2048 descriptors
+head epoch 1 loss 1.0
+restart 9 [2, 3]
+archived unet + head (1, 3, 60, 80) PASS
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+input 1 export 0 mean_abs_8bit 0.0 max 0.0
+input 101 export 100 mean_abs_8bit 0.0 max 0.0
+input 201 export 200 mean_abs_8bit 0.0 max 0.0
+input 392 export 391 mean_abs_8bit 0.0 max 0.0
+G_B current versus saved fake_A 0 0.030200602486729622
+G_B current versus saved fake_A 100 0.038288529962301254
+G_B current versus saved fake_A 200 0.04347306117415428
+G_B current versus saved fake_A 391 0.09693904966115952
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+checked 48 max_abs_coordinate_delta 0.0 matching_counts 48
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+checked 48 max_abs_coordinate_delta 0.0 matching_counts 48
+Verification completed

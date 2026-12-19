@@ -1,0 +1,40 @@
+test_absolute_pnp (test_core.GeometryTests) ... ok
+test_grid (test_core.GeometryTests) ... ok
+test_invalid_map (test_core.GeometryTests) ... ok
+test_mask (test_core.GeometryTests) ... ok
+test_proj (test_core.GeometryTests) ... ok
+test_robust_endpoints (test_core.GeometryTests) ... ok
+test_route (test_core.GeometryTests) ... ok
+test_warp (test_core.GeometryTests) ... ok
+test_archived_decoder (test_core.ProtocolTests) ... ok
+test_confidence (test_core.ProtocolTests) ... ok
+test_cosine (test_core.ProtocolTests) ... ok
+test_latest (test_core.ProtocolTests) ... ok
+test_metrics_and_gaps (test_core.ProtocolTests) ... ok
+test_timed_ingestion (test_core.ProtocolTests) ... live skipped 1
+ok
+test_unlabeled_stream (test_core.ProtocolTests) ... ok
+test_window (test_core.ProtocolTests) ... ok
+test_bad_cache_no_mutation (test_defaults.DefaultTests) ... Texture slots 8, source augmentations 7
+Texture slots 8, source augmentations 7
+ok
+test_explicit_settings (test_defaults.DefaultTests) ... ok
+test_filtered_generation (test_defaults.DefaultTests) ... Texture slots 8, source augmentations 2
+ok
+test_legacy_slots (test_defaults.DefaultTests) ... Texture slots 8, source augmentations 0
+ok
+test_missing_first_legacy_directory (test_defaults.DefaultTests) ... Texture slots 8, source augmentations 7
+ok
+test_strict_policy (test_defaults.DefaultTests) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.592s
+
+OK
+Texture slots 32, source augmentations 0
+offline 1 33.73359298706055
+first step encoder delta 0.00010001659393310547
+Texture slots 32, source augmentations 0
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+PASS offline gradients and resume

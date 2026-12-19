@@ -1,0 +1,42 @@
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+cycle epoch 1 loss 3.047715425491333
+decoder epoch 1 loss 400.123779296875
+decoder epoch 2 loss 379.8575134277344
+cycle epoch 2 loss 2.5677075386047363
+decoder epoch 3 loss 369.9870910644531
+decoder epoch 4 loss 369.168212890625
+decoder epoch 5 loss 366.2134094238281
+cycle epoch 3 loss 2.1560754776000977
+decoder epoch 6 loss 367.3354797363281
+decoder epoch 7 loss 352.8317565917969
+cycle epoch 4 loss 1.945953369140625
+decoder epoch 8 loss 355.0763244628906
+decoder epoch 9 loss 364.5624694824219
+decoder epoch 10 loss 359.08929443359375
+cycle epoch 5 loss 2.5520570278167725
+decoder epoch 11 loss 372.8368835449219
+decoder epoch 12 loss 357.1822814941406
+cycle epoch 6 loss 2.1427178382873535
+decoder epoch 13 loss 364.54241943359375
+decoder epoch 14 loss 370.14544677734375
+decoder epoch 15 loss 390.5503234863281
+cycle epoch 7 loss 1.75742769241333
+decoder epoch 16 loss 353.5851745605469
+decoder epoch 17 loss 365.6280517578125
+cycle epoch 8 loss 1.8765407800674438
+decoder epoch 18 loss 363.3465270996094
+decoder epoch 19 loss 358.7637634277344
+decoder epoch 20 loss 346.4690856933594
+head buffer 8000000 descriptors
+head epoch 1 loss 16.687753677368164
+head epoch 2 loss 12.967398643493652
+head epoch 3 loss 11.688525199890137
+head epoch 4 loss 10.074716567993164
+head epoch 5 loss 8.410101890563965
+head epoch 6 loss 6.954693794250488
+head epoch 7 loss 6.105576992034912
+head epoch 8 loss 5.033051490783691
+head epoch 9 loss 4.323543071746826
+head epoch 10 loss 0.9347640872001648
+initialized 15800 {'head': 0.9347640872001648, 'cycle': (1.8765407800674438, 0.15876926481723785), 'decoder': 346.4690856933594}

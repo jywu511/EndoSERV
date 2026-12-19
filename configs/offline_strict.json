@@ -1,0 +1,17 @@
+{
+  "encoder": "recovery/weights/ace_encoder_pretrained.pt",
+  "offline_steps": 1000000,
+  "device": "cuda:0",
+  "seed": 42,
+  "head": "new_case",
+  "height": 480,
+  "width": 640,
+  "samples": 1024,
+  "offline_lr": 0.0001,
+  "margin": 1.0,
+  "texture_policy": "strict",
+  "diffusion_model": "../diffuseMix/models",
+  "diffusion_steps": 100,
+  "guidance_scale": 4.0,
+  "image_guidance_scale": 1.5
+}

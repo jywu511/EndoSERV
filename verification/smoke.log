@@ -1,0 +1,11 @@
+Writing outputs to scratch/replay.qpQ4v7
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+cycle epoch 1 loss 12.045645713806152
+decoder epoch 1 loss 474.17364501953125
+head buffer 2048 descriptors
+head epoch 1 loss 1.0
+initialized 3 {'head': 1.0, 'cycle': (12.045645713806152, 0.7006075978279114), 'decoder': 474.17364501953125}
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Checkpoint replay verified on 2 frames

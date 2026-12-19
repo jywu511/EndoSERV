@@ -1,0 +1,10 @@
+Guidance 4.0 image guidance 1.5 steps 100
+Texture slots 16, source augmentations 14
+offline 1 31.825763702392578
+generated 16 Counter({'source_aug': 14, 'instruct_pix2pix': 2})
+train 16 Counter({'source_aug': 14, 'cache': 2})
+PASS all 16 generated and training files byte matched
+Texture slots 32, source augmentations 0
+offline 1 33.73359298706055
+strict 32 Counter({'cache': 32})
+PASS strict cached training

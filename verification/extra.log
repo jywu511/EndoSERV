@@ -1,0 +1,17 @@
+Texture slots 32, source augmentations 29
+offline 1 31.93056297302246
+generated 8 Counter({'source_aug': 6, 'instruct_pix2pix': 2})
+mixed 32 Counter({'source_aug': 29, 'cache': 3})
+PASS mixed texture training
+cycle epoch 1 loss 12.04561996459961
+decoder epoch 1 loss 100.08973693847656
+head buffer 2048 descriptors
+head epoch 1 loss 0.9999340772628784
+initialized 3 {'head': 0.9999340772628784, 'cycle': (12.04561996459961, 0.7006033658981323), 'decoder': 100.08973693847656}
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/user/anaconda3/envs/ace0/lib/python3.8/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+PASS animal_unet reduced training & replay 2

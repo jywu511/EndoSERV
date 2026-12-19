@@ -1,0 +1,529 @@
+[34;1mSampling 100 hypotheses.[0m
+Done in 1.29263s.
+[34;1mCalculating scores.[0m
+Done in 0.0308134s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 0.77636 (Selection Probability: 1%)
+Entropy of hypothesis distribution: 6.63059
+Done in 4.8116e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.0010032s.
+sample_dir 0 max_coord_delta 0.0 final 35 reference 35
+[34;1mSampling 100 hypotheses.[0m
+Done in 1.11257s.
+[34;1mCalculating scores.[0m
+Done in 0.0282981s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 1.60427 (Selection Probability: 3%)
+Entropy of hypothesis distribution: 6.57232
+Done in 4.608e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00210095s.
+sample_dir 69 max_coord_delta 0.0 final 90 reference 90
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.957729s.
+[34;1mCalculating scores.[0m
+Done in 0.0275819s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 2.09911 (Selection Probability: 5%)
+Entropy of hypothesis distribution: 6.45253
+Done in 2.9424e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00156022s.
+sample_dir 138 max_coord_delta 0.0 final 103 reference 103
+[34;1mSampling 100 hypotheses.[0m
+Done in 1.04901s.
+[34;1mCalculating scores.[0m
+Done in 0.0328869s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 1.5183 (Selection Probability: 3%)
+Entropy of hypothesis distribution: 6.57261
+Done in 3.3318e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.002192s.
+sample_dir 208 max_coord_delta 0.0 final 74 reference 74
+[34;1mSampling 100 hypotheses.[0m
+Done in 1.14341s.
+[34;1mCalculating scores.[0m
+Done in 0.0292982s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 1.18436 (Selection Probability: 2%)
+Entropy of hypothesis distribution: 6.61098
+Done in 3.1597e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00160375s.
+sample_dir 277 max_coord_delta 0.0 final 69 reference 69
+[34;1mSampling 100 hypotheses.[0m
+Done in 1.06304s.
+[34;1mCalculating scores.[0m
+Done in 0.0290923s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 1.25051 (Selection Probability: 2%)
+Entropy of hypothesis distribution: 6.57254
+Done in 3.5467e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.000873196s.
+sample_dir 347 max_coord_delta 0.0 final 64 reference 64
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.361426s.
+[34;1mCalculating scores.[0m
+Done in 0.028487s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 5.85577 (Selection Probability: 15%)
+Entropy of hypothesis distribution: 4.80356
+Done in 3.319e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.0020414s.
+sample_dir 416 max_coord_delta 0.0 final 298 reference 298
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.233301s.
+[34;1mCalculating scores.[0m
+Done in 0.0278505s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 9.2978 (Selection Probability: 38%)
+Entropy of hypothesis distribution: 3.52414
+Done in 2.971e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00502822s.
+sample_dir 486 max_coord_delta 0.0 final 456 reference 456
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.243254s.
+[34;1mCalculating scores.[0m
+Done in 0.0287425s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 6.81364 (Selection Probability: 11%)
+Entropy of hypothesis distribution: 4.7488
+Done in 3.1028e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00538832s.
+sample_dir 555 max_coord_delta 0.0 final 358 reference 358
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.899767s.
+[34;1mCalculating scores.[0m
+Done in 0.0299754s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 2.96839 (Selection Probability: 9%)
+Entropy of hypothesis distribution: 6.1609
+Done in 3.8857e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.001164s.
+sample_dir 625 max_coord_delta 0.0 final 143 reference 143
+[34;1mSampling 100 hypotheses.[0m
+Done in 1.22085s.
+[34;1mCalculating scores.[0m
+Done in 0.0281352s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 1.09097 (Selection Probability: 2%)
+Entropy of hypothesis distribution: 6.61351
+Done in 3.2128e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00140494s.
+sample_dir 694 max_coord_delta 0.0 final 52 reference 52
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.87055s.
+[34;1mCalculating scores.[0m
+Done in 0.02925s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 2.03519 (Selection Probability: 5%)
+Entropy of hypothesis distribution: 6.4682
+Done in 3.1114e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00128666s.
+sample_dir 764 max_coord_delta 0.0 final 99 reference 99
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.633839s.
+[34;1mCalculating scores.[0m
+Done in 0.0288283s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 2.37732 (Selection Probability: 6%)
+Entropy of hypothesis distribution: 6.33895
+Done in 3.2691e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00188389s.
+sample_dir3 0 max_coord_delta 0.0 final 129 reference 129
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.646322s.
+[34;1mCalculating scores.[0m
+Done in 0.0289181s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 2.82069 (Selection Probability: 6%)
+Entropy of hypothesis distribution: 6.0776
+Done in 3.3368e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00230541s.
+sample_dir3 25 max_coord_delta 0.0 final 136 reference 136
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.620205s.
+[34;1mCalculating scores.[0m
+Done in 0.0308948s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 3.23897 (Selection Probability: 10%)
+Entropy of hypothesis distribution: 5.95024
+Done in 3.3569e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00390755s.
+sample_dir3 50 max_coord_delta 0.0 final 174 reference 174
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.553741s.
+[34;1mCalculating scores.[0m
+Done in 0.0305809s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 4.52018 (Selection Probability: 16%)
+Entropy of hypothesis distribution: 5.28178
+Done in 3.7047e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00368928s.
+sample_dir3 75 max_coord_delta 0.0 final 212 reference 212
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.508803s.
+[34;1mCalculating scores.[0m
+Done in 0.0279968s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 5.04804 (Selection Probability: 32%)
+Entropy of hypothesis distribution: 4.97663
+Done in 3.0216e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00281544s.
+sample_dir3 100 max_coord_delta 0.0 final 275 reference 275
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.580618s.
+[34;1mCalculating scores.[0m
+Done in 0.0316489s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 3.82001 (Selection Probability: 9%)
+Entropy of hypothesis distribution: 5.68331
+Done in 3.6342e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00382362s.
+sample_dir3 125 max_coord_delta 0.0 final 214 reference 214
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.536303s.
+[34;1mCalculating scores.[0m
+Done in 0.0292365s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 4.59986 (Selection Probability: 17%)
+Entropy of hypothesis distribution: 5.29809
+Done in 3.6564e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.0053713s.
+sample_dir3 150 max_coord_delta 0.0 final 248 reference 248
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.838252s.
+[34;1mCalculating scores.[0m
+Done in 0.0302762s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 2.25014 (Selection Probability: 4%)
+Entropy of hypothesis distribution: 6.31872
+Done in 2.8969e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.000816453s.
+sample_dir3 175 max_coord_delta 0.0 final 107 reference 107
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.800674s.
+[34;1mCalculating scores.[0m
+Done in 0.028052s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 3.44372 (Selection Probability: 13%)
+Entropy of hypothesis distribution: 5.85529
+Done in 3.3237e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00250568s.
+sample_dir3 200 max_coord_delta 0.0 final 186 reference 186
+[34;1mSampling 100 hypotheses.[0m
+Done in 1.12948s.
+[34;1mCalculating scores.[0m
+Done in 0.0299626s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 3.02687 (Selection Probability: 10%)
+Entropy of hypothesis distribution: 6.11432
+Done in 3.2518e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.0025866s.
+sample_dir3 225 max_coord_delta 0.0 final 160 reference 160
+[34;1mSampling 100 hypotheses.[0m
+Done in 1.18948s.
+[34;1mCalculating scores.[0m
+Done in 0.027823s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 1.455 (Selection Probability: 3%)
+Entropy of hypothesis distribution: 6.57836
+Done in 3.0483e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00221358s.
+sample_dir3 250 max_coord_delta 0.0 final 93 reference 93
+[34;1mSampling 100 hypotheses.[0m
+Done in 1.2035s.
+[34;1mCalculating scores.[0m
+Done in 0.0286744s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 1.59904 (Selection Probability: 3%)
+Entropy of hypothesis distribution: 6.57902
+Done in 3.0511e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00177238s.
+sample_dir3 275 max_coord_delta 0.0 final 83 reference 83
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.423618s.
+[34;1mCalculating scores.[0m
+Done in 0.03105s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 4.04906 (Selection Probability: 10%)
+Entropy of hypothesis distribution: 5.722
+Done in 3.4347e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00185254s.
+sample_dir6 0 max_coord_delta 0.0 final 207 reference 207
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.261728s.
+[34;1mCalculating scores.[0m
+Done in 0.0282749s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 6.18143 (Selection Probability: 17%)
+Entropy of hypothesis distribution: 4.45691
+Done in 3.1551e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00240274s.
+sample_dir6 103 max_coord_delta 0.0 final 334 reference 334
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.156592s.
+[34;1mCalculating scores.[0m
+Done in 0.0316568s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 8.34629 (Selection Probability: 25%)
+Entropy of hypothesis distribution: 4.33752
+Done in 3.0996e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00301743s.
+sample_dir6 207 max_coord_delta 0.0 final 463 reference 463
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.119396s.
+[34;1mCalculating scores.[0m
+Done in 0.027972s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 9.8683 (Selection Probability: 23%)
+Entropy of hypothesis distribution: 3.36324
+Done in 3.089e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00439981s.
+sample_dir6 311 max_coord_delta 0.0 final 538 reference 538
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.118037s.
+[34;1mCalculating scores.[0m
+Done in 0.0301133s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 10.2875 (Selection Probability: 44%)
+Entropy of hypothesis distribution: 2.69231
+Done in 2.9601e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00399692s.
+sample_dir6 414 max_coord_delta 0.0 final 509 reference 509
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.134244s.
+[34;1mCalculating scores.[0m
+Done in 0.0295707s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 11.6645 (Selection Probability: 43%)
+Entropy of hypothesis distribution: 2.70665
+Done in 2.9428e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00331576s.
+sample_dir6 518 max_coord_delta 0.0 final 568 reference 568
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.152726s.
+[34;1mCalculating scores.[0m
+Done in 0.0297514s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 8.82756 (Selection Probability: 19%)
+Entropy of hypothesis distribution: 4.15448
+Done in 3.1764e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.0139533s.
+sample_dir6 622 max_coord_delta 0.0 final 625 reference 625
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.232752s.
+[34;1mCalculating scores.[0m
+Done in 0.0303062s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 7.45543 (Selection Probability: 13%)
+Entropy of hypothesis distribution: 4.51008
+Done in 3.2166e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00146474s.
+sample_dir6 726 max_coord_delta 0.0 final 364 reference 364
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.256811s.
+[34;1mCalculating scores.[0m
+Done in 0.0306887s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 6.52087 (Selection Probability: 31%)
+Entropy of hypothesis distribution: 4.07014
+Done in 3.2031e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00245297s.
+sample_dir6 829 max_coord_delta 0.0 final 324 reference 324
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.239374s.
+[34;1mCalculating scores.[0m
+Done in 0.029242s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 7.35367 (Selection Probability: 34%)
+Entropy of hypothesis distribution: 4.14925
+Done in 3.2701e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00383172s.
+sample_dir6 933 max_coord_delta 0.0 final 366 reference 366
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.166994s.
+[34;1mCalculating scores.[0m
+Done in 0.0312562s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 9.09002 (Selection Probability: 22%)
+Entropy of hypothesis distribution: 3.59716
+Done in 3.1207e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00768622s.
+sample_dir6 1037 max_coord_delta 0.0 final 490 reference 490
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.125487s.
+[34;1mCalculating scores.[0m
+Done in 0.0277176s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 11.1065 (Selection Probability: 31%)
+Entropy of hypothesis distribution: 3.28019
+Done in 2.9088e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.0054907s.
+sample_dir6 1141 max_coord_delta 0.0 final 615 reference 615
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.350603s.
+[34;1mCalculating scores.[0m
+Done in 0.0281029s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 4.6514 (Selection Probability: 9%)
+Entropy of hypothesis distribution: 5.32014
+Done in 3.1232e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00546918s.
+sample_dir7 0 max_coord_delta 0.0 final 286 reference 286
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.310891s.
+[34;1mCalculating scores.[0m
+Done in 0.0290139s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 8.20002 (Selection Probability: 42%)
+Entropy of hypothesis distribution: 3.21402
+Done in 2.9695e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00348031s.
+sample_dir7 33 max_coord_delta 0.0 final 427 reference 427
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.348261s.
+[34;1mCalculating scores.[0m
+Done in 0.0295521s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 5.58515 (Selection Probability: 14%)
+Entropy of hypothesis distribution: 4.67142
+Done in 2.9438e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00738522s.
+sample_dir7 67 max_coord_delta 0.0 final 418 reference 418
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.356381s.
+[34;1mCalculating scores.[0m
+Done in 0.0303321s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 5.32884 (Selection Probability: 18%)
+Entropy of hypothesis distribution: 4.96332
+Done in 3.7988e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00772057s.
+sample_dir7 100 max_coord_delta 0.0 final 427 reference 427
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.384802s.
+[34;1mCalculating scores.[0m
+Done in 0.027869s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 5.52416 (Selection Probability: 18%)
+Entropy of hypothesis distribution: 4.88838
+Done in 3.0893e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00777399s.
+sample_dir7 134 max_coord_delta 0.0 final 410 reference 410
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.291325s.
+[34;1mCalculating scores.[0m
+Done in 0.0282848s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 6.37999 (Selection Probability: 28%)
+Entropy of hypothesis distribution: 4.18904
+Done in 4.5475e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00728951s.
+sample_dir7 167 max_coord_delta 0.0 final 439 reference 439
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.269947s.
+[34;1mCalculating scores.[0m
+Done in 0.0282514s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 7.92206 (Selection Probability: 39%)
+Entropy of hypothesis distribution: 3.78383
+Done in 3.0977e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00284795s.
+sample_dir7 201 max_coord_delta 0.0 final 402 reference 402
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.259874s.
+[34;1mCalculating scores.[0m
+Done in 0.0292235s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 6.20084 (Selection Probability: 15%)
+Entropy of hypothesis distribution: 4.89819
+Done in 4.2929e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00346045s.
+sample_dir7 234 max_coord_delta 0.0 final 373 reference 373
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.290236s.
+[34;1mCalculating scores.[0m
+Done in 0.0294361s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 7.80993 (Selection Probability: 39%)
+Entropy of hypothesis distribution: 2.84326
+Done in 3.1466e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00218248s.
+sample_dir7 268 max_coord_delta 0.0 final 400 reference 400
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.227248s.
+[34;1mCalculating scores.[0m
+Done in 0.0292s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 7.63135 (Selection Probability: 34%)
+Entropy of hypothesis distribution: 4.1388
+Done in 2.8027e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.000680163s.
+sample_dir7 301 max_coord_delta 0.0 final 353 reference 353
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.107965s.
+[34;1mCalculating scores.[0m
+Done in 0.0289161s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 10.1783 (Selection Probability: 22%)
+Entropy of hypothesis distribution: 4.10345
+Done in 2.9882e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.0119878s.
+sample_dir7 335 max_coord_delta 0.0 final 575 reference 575
+[34;1mSampling 100 hypotheses.[0m
+Done in 0.258035s.
+[34;1mCalculating scores.[0m
+Done in 0.0294839s.
+[34;1mDrawing final hypothesis.[0m
+Soft inlier count: 11.2394 (Selection Probability: 57%)
+Entropy of hypothesis distribution: 2.48801
+Done in 3.0811e-05s.
+[34;1mRefining winning pose:[0m
+Done in 0.00502595s.
+sample_dir7 369 max_coord_delta 0.0 final 579 reference 579
+checked 48 max_abs_coordinate_delta 0.0 matching_counts 48

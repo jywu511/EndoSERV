@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "endoserv"
+version = "0.1.0"
+description = "Absolute monocular endoscopic localization via real-to-virtual adaptation"
+requires-python = ">=3.8"
+dependencies = ["torch>=2.0", "torchvision>=0.15", "numpy>=1.23,<2", "Pillow>=9.2", "scipy", "timm==0.6.7"]
+
+[project.optional-dependencies]
+opencv = ["opencv-python>=4.5,<4.12"]
+render = ["open3d>=0.16"]
+textures = ["diffusers>=0.33", "transformers>=4.41", "accelerate", "safetensors"]
+
+[tool.setuptools.packages.find]
+include = ["endoserv*"]
+
+[tool.setuptools.package-data]
+"endoserv.vendor" = ["LICENSE.*"]
+
+[tool.ruff]
+line-length = 104
+target-version = "py38"
+extend-exclude = ["endoserv/vendor"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
